@@ -1,0 +1,332 @@
+{
+ "id": "lagos",
+ "name": "Lagos",
+ "country": "Nigeria",
+ "currency": "₦",
+ "source": "LAWMA Blue Box programme: blue bag for recyclables, black for general waste. Simplified; check LAWMA for your area.",
+ "bins": {
+  "blue": {
+   "label": "Blue bin",
+   "sub": "Recyclables · LAWMA Blue Box",
+   "color": "#2f6bff"
+  },
+  "black": {
+   "label": "Black bin",
+   "sub": "General waste",
+   "color": "#1d1f24"
+  },
+  "dropoff": {
+   "label": "Keep it separate",
+   "sub": "Hazardous or e-waste",
+   "color": "#e8590c"
+  },
+  "reuse": {
+   "label": "Give it a second life",
+   "sub": "Reuse or donate",
+   "color": "#0f9d58"
+  }
+ },
+ "rules": {
+  "pet_bottle": {
+   "bin": "blue",
+   "sell": true,
+   "why": "PET bottles are the most valuable plastic in Lagos. Recyclers and buy-back schemes pay for them by the kilo.",
+   "prep": [
+    "Empty it",
+    "Crush it flat",
+    "Keep the cap on"
+   ]
+  },
+  "sachet": {
+   "bin": "blue",
+   "sell": true,
+   "why": "Pure-water sachets are clean, single-type plastic. Recyclers buy them by the kilo and turn them into new bags.",
+   "prep": [
+    "Shake out the water",
+    "Stack them flat"
+   ]
+  },
+  "hdpe_container": {
+   "bin": "blue",
+   "sell": true,
+   "why": "Rigid plastic containers are recyclable, and plastic buyers often take them.",
+   "prep": [
+    "Empty and rinse",
+    "Lid back on"
+   ]
+  },
+  "plastic_tub": {
+   "bin": "blue",
+   "why": "Rigid plastic cups and tubs are recyclable once clean.",
+   "prep": [
+    "Scrape and rinse"
+   ]
+  },
+  "bottle_caps": {
+   "bin": "blue",
+   "why": "Caps are recyclable plastic. Screw them back on the bottle so they don't get lost.",
+   "prep": [
+    "Put them back on bottles"
+   ]
+  },
+  "plastic_bag": {
+   "bin": "blue",
+   "why": "Clean nylon is recyclable plastic film. Dirty or wet bags go in black instead.",
+   "prep": [
+    "Only if clean and dry",
+    "Stuff bags into one bag"
+   ]
+  },
+  "snack_wrapper": {
+   "bin": "black",
+   "why": "Foil-lined wrappers are layers of plastic and metal glued together, so recyclers can't separate them.",
+   "prep": []
+  },
+  "noodle_wrapper": {
+   "bin": "black",
+   "why": "Noodle packets are layered plastic film with oil on them, so no recycler can use them.",
+   "prep": []
+  },
+  "styrofoam": {
+   "bin": "black",
+   "why": "Foam is mostly air, and nobody buys it. Lagos banned styrofoam food packs: announced in 2024, enforced from July 2025.",
+   "prep": [
+    "Never burn it"
+   ]
+  },
+  "plastic_cutlery": {
+   "bin": "black",
+   "why": "Too small and mixed to sort. Lagos has also banned single-use straws and cutlery since July 2025.",
+   "prep": []
+  },
+  "drink_can": {
+   "bin": "blue",
+   "sell": true,
+   "why": "Aluminium recycles forever and always has scrap value.",
+   "prep": [
+    "Empty it",
+    "Crush it"
+   ]
+  },
+  "food_tin": {
+   "bin": "blue",
+   "sell": true,
+   "why": "Steel tins are bought by scrap metal dealers.",
+   "prep": [
+    "Rinse it",
+    "Lid inside the tin"
+   ]
+  },
+  "aerosol": {
+   "bin": "dropoff",
+   "why": "Only a completely empty can goes in blue. Never burn or pierce one: it can explode.",
+   "prep": [
+    "Make sure it is empty",
+    "Never burn"
+   ]
+  },
+  "foil": {
+   "bin": "blue",
+   "why": "Clean aluminium foil is recyclable metal.",
+   "prep": [
+    "Wipe off food",
+    "Scrunch into a ball"
+   ]
+  },
+  "glass_bottle": {
+   "bin": "blue",
+   "sell": true,
+   "why": "Many drinks bottles in Lagos are returnable: the seller takes them back for reuse.",
+   "prep": [
+    "Return it to the seller if you can"
+   ]
+  },
+  "glass_jar": {
+   "bin": "blue",
+   "why": "Glass jars are recyclable once empty.",
+   "prep": [
+    "Rinse it",
+    "Lid off"
+   ]
+  },
+  "broken_glass": {
+   "bin": "black",
+   "why": "Broken glass can't be sorted safely. Wrap it so it doesn't cut the waste pickers who sort Lagos bins.",
+   "prep": [
+    "Wrap it in paper or a carton",
+    "Label it \"glass\""
+   ]
+  },
+  "newspaper": {
+   "bin": "blue",
+   "sell": true,
+   "why": "Old newspapers are bought by paper recyclers. Keep them dry.",
+   "prep": [
+    "Keep dry",
+    "Bundle together"
+   ]
+  },
+  "office_paper": {
+   "bin": "blue",
+   "sell": true,
+   "why": "Office paper is high-grade paper that recyclers buy.",
+   "prep": [
+    "Keep dry"
+   ]
+  },
+  "receipt": {
+   "bin": "black",
+   "why": "Thermal receipts carry chemicals that contaminate paper recycling.",
+   "prep": []
+  },
+  "tissue": {
+   "bin": "black",
+   "why": "Used tissue is too dirty, and its fibres too short, to recycle.",
+   "prep": []
+  },
+  "paper_cup": {
+   "bin": "black",
+   "why": "Paper cups have a plastic lining that most recyclers can't remove.",
+   "prep": []
+  },
+  "cardboard_box": {
+   "bin": "blue",
+   "sell": true,
+   "why": "Cardboard is bought by paper recyclers. Flat boxes take less space.",
+   "prep": [
+    "Flatten it",
+    "Keep it dry"
+   ]
+  },
+  "thin_card": {
+   "bin": "blue",
+   "why": "Thin card packaging recycles with paper.",
+   "prep": [
+    "Flatten it"
+   ]
+  },
+  "egg_tray": {
+   "bin": "reuse",
+   "why": "Egg sellers reuse trays. Give it back next time you buy eggs.",
+   "prep": [
+    "Return it to the egg seller"
+   ]
+  },
+  "pizza_box": {
+   "bin": "black",
+   "why": "Grease ruins paper recycling. Tear off the clean lid for the blue bin.",
+   "prep": [
+    "Tear off clean parts for blue"
+   ]
+  },
+  "drink_carton": {
+   "bin": "black",
+   "why": "Cartons are layers of paper, plastic and foil, and few Lagos recyclers can process them.",
+   "prep": [
+    "Flatten it"
+   ]
+  },
+  "food_scraps": {
+   "bin": "black",
+   "why": "Lagos has no food-waste collection, so food goes in black. Keep it out of blue: food spoils recyclables.",
+   "prep": [
+    "Better still: compost it"
+   ]
+  },
+  "peels": {
+   "bin": "black",
+   "why": "Peels go in black in Lagos, but they make great compost.",
+   "prep": [
+    "Better still: compost it"
+   ]
+  },
+  "bones_shells": {
+   "bin": "black",
+   "why": "Bones and shells are food waste.",
+   "prep": []
+  },
+  "battery": {
+   "bin": "dropoff",
+   "why": "Batteries leak toxic metals and can start fires in waste trucks.",
+   "prep": [
+    "Collect them in a jar",
+    "Give them to an e-waste collector"
+   ]
+  },
+  "cable": {
+   "bin": "dropoff",
+   "why": "Cables and chargers contain copper that e-waste collectors recover.",
+   "prep": [
+    "Give it to an e-waste collector or phone repairer"
+   ]
+  },
+  "phone": {
+   "bin": "dropoff",
+   "why": "Phones contain valuable metals and toxic parts. Repairers and e-waste collectors take them.",
+   "prep": [
+    "Wipe your data",
+    "Give it to a repairer or e-waste collector"
+   ]
+  },
+  "bulb": {
+   "bin": "dropoff",
+   "why": "Energy-saving bulbs contain mercury.",
+   "prep": [
+    "Don't break it",
+    "Keep it separate"
+   ]
+  },
+  "medicine": {
+   "bin": "dropoff",
+   "why": "Expired medicine should go back to a pharmacy, not into a dumpsite.",
+   "prep": [
+    "Take it to a pharmacy",
+    "Empty blister packs go in black"
+   ]
+  },
+  "clothes": {
+   "bin": "reuse",
+   "why": "Clothes in good shape are worth more worn than buried.",
+   "prep": [
+    "Donate or give away",
+    "Rags make good cleaning cloths"
+   ]
+  },
+  "shoes": {
+   "bin": "reuse",
+   "why": "Cobblers can fix most shoes, and wearable pairs can be given away.",
+   "prep": [
+    "Repair or donate"
+   ]
+  },
+  "pen": {
+   "bin": "black",
+   "why": "Pens are mixed plastic and metal, too small to recycle.",
+   "prep": []
+  },
+  "face_mask": {
+   "bin": "black",
+   "why": "Used masks are hygiene waste.",
+   "prep": [
+    "Cut the ear loops"
+   ]
+  },
+  "diaper": {
+   "bin": "black",
+   "why": "Hygiene waste always goes in general waste.",
+   "prep": [
+    "Wrap it"
+   ]
+  },
+  "cigarette": {
+   "bin": "black",
+   "why": "Filters are plastic and toxic, so never drop them on the ground.",
+   "prep": []
+  },
+  "toothpaste_tube": {
+   "bin": "black",
+   "why": "Tubes are layered plastic and foil.",
+   "prep": []
+  }
+ }
+}

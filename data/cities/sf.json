@@ -1,0 +1,290 @@
+{
+ "id": "sf",
+ "name": "San Francisco",
+ "country": "USA",
+ "currency": "$",
+ "source": "Simplified from Recology San Francisco's three-bin guidance. Check recology.com for the full list.",
+ "bins": {
+  "blue": {
+   "label": "Blue bin",
+   "sub": "Recycling",
+   "color": "#2f6bff"
+  },
+  "green": {
+   "label": "Green bin",
+   "sub": "Compost",
+   "color": "#2f9e44"
+  },
+  "black": {
+   "label": "Black bin",
+   "sub": "Landfill",
+   "color": "#1d1f24"
+  },
+  "dropoff": {
+   "label": "Special drop-off",
+   "sub": "Hazardous or e-waste",
+   "color": "#e8590c"
+  },
+  "reuse": {
+   "label": "Reuse or donate",
+   "sub": "Give it a second life",
+   "color": "#0f9d58"
+  }
+ },
+ "rules": {
+  "pet_bottle": {
+   "bin": "blue",
+   "why": "Plastic bottles are recyclable.",
+   "prep": [
+    "Empty it",
+    "Cap on"
+   ]
+  },
+  "sachet": {
+   "bin": "black",
+   "why": "Small plastic film tangles the sorting machines.",
+   "prep": []
+  },
+  "hdpe_container": {
+   "bin": "blue",
+   "why": "Rigid plastic containers are recyclable.",
+   "prep": [
+    "Empty and rinse"
+   ]
+  },
+  "plastic_tub": {
+   "bin": "blue",
+   "why": "Rigid plastic cups and tubs are recyclable.",
+   "prep": [
+    "Rinse"
+   ]
+  },
+  "bottle_caps": {
+   "bin": "blue",
+   "why": "Caps are recyclable on the bottle.",
+   "prep": [
+    "Put them back on"
+   ]
+  },
+  "plastic_bag": {
+   "bin": "black",
+   "why": "Plastic bags and film tangle the sorting machines. Some stores take them back.",
+   "prep": []
+  },
+  "snack_wrapper": {
+   "bin": "black",
+   "why": "Layered wrappers can't be recycled.",
+   "prep": []
+  },
+  "noodle_wrapper": {
+   "bin": "black",
+   "why": "Layered film can't be recycled.",
+   "prep": []
+  },
+  "styrofoam": {
+   "bin": "black",
+   "why": "Foam isn't accepted in recycling.",
+   "prep": []
+  },
+  "plastic_cutlery": {
+   "bin": "black",
+   "why": "Too small to sort.",
+   "prep": []
+  },
+  "drink_can": {
+   "bin": "blue",
+   "why": "Aluminium cans are recyclable.",
+   "prep": [
+    "Empty it"
+   ]
+  },
+  "food_tin": {
+   "bin": "blue",
+   "why": "Metal cans are recyclable.",
+   "prep": [
+    "Rinse it"
+   ]
+  },
+  "aerosol": {
+   "bin": "blue",
+   "why": "Empty aerosol cans are recyclable metal.",
+   "prep": [
+    "Only if completely empty"
+   ]
+  },
+  "foil": {
+   "bin": "blue",
+   "why": "Clean foil is recyclable.",
+   "prep": [
+    "Scrunch into a ball"
+   ]
+  },
+  "glass_bottle": {
+   "bin": "blue",
+   "why": "Glass bottles are recyclable.",
+   "prep": [
+    "Empty it"
+   ]
+  },
+  "glass_jar": {
+   "bin": "blue",
+   "why": "Glass jars are recyclable.",
+   "prep": [
+    "Rinse it"
+   ]
+  },
+  "broken_glass": {
+   "bin": "black",
+   "why": "Broken glass is a hazard for sorters.",
+   "prep": [
+    "Wrap it"
+   ]
+  },
+  "newspaper": {
+   "bin": "blue",
+   "why": "Paper is recyclable.",
+   "prep": []
+  },
+  "office_paper": {
+   "bin": "blue",
+   "why": "Paper is recyclable.",
+   "prep": []
+  },
+  "receipt": {
+   "bin": "black",
+   "why": "Thermal paper contaminates recycling.",
+   "prep": []
+  },
+  "tissue": {
+   "bin": "green",
+   "why": "Food-soiled paper and tissues compost.",
+   "prep": []
+  },
+  "paper_cup": {
+   "bin": "green",
+   "why": "Paper cups go in compost in San Francisco.",
+   "prep": []
+  },
+  "cardboard_box": {
+   "bin": "blue",
+   "why": "Cardboard is recyclable.",
+   "prep": [
+    "Flatten it"
+   ]
+  },
+  "thin_card": {
+   "bin": "blue",
+   "why": "Paperboard is recyclable.",
+   "prep": [
+    "Flatten it"
+   ]
+  },
+  "egg_tray": {
+   "bin": "green",
+   "why": "Paper pulp egg trays compost.",
+   "prep": []
+  },
+  "pizza_box": {
+   "bin": "green",
+   "why": "Greasy pizza boxes go in compost.",
+   "prep": []
+  },
+  "drink_carton": {
+   "bin": "blue",
+   "why": "Cartons are accepted in recycling.",
+   "prep": [
+    "Empty it"
+   ]
+  },
+  "food_scraps": {
+   "bin": "green",
+   "why": "All food scraps go in compost.",
+   "prep": []
+  },
+  "peels": {
+   "bin": "green",
+   "why": "Peels go in compost.",
+   "prep": []
+  },
+  "bones_shells": {
+   "bin": "green",
+   "why": "Bones and shells compost in the city's facility.",
+   "prep": []
+  },
+  "battery": {
+   "bin": "dropoff",
+   "why": "Batteries can start fires in trucks.",
+   "prep": [
+    "Use a household battery drop-off"
+   ]
+  },
+  "cable": {
+   "bin": "dropoff",
+   "why": "Cables are e-waste.",
+   "prep": [
+    "E-waste drop-off"
+   ]
+  },
+  "phone": {
+   "bin": "dropoff",
+   "why": "Phones are e-waste.",
+   "prep": [
+    "Wipe your data",
+    "E-waste drop-off"
+   ]
+  },
+  "bulb": {
+   "bin": "dropoff",
+   "why": "Bulbs can contain mercury.",
+   "prep": [
+    "Hazardous waste drop-off"
+   ]
+  },
+  "medicine": {
+   "bin": "dropoff",
+   "why": "Medicine goes to a pharmacy take-back.",
+   "prep": [
+    "Pharmacy take-back"
+   ]
+  },
+  "clothes": {
+   "bin": "reuse",
+   "why": "Textiles are worth more reused.",
+   "prep": [
+    "Donate"
+   ]
+  },
+  "shoes": {
+   "bin": "reuse",
+   "why": "Wearable shoes can be donated.",
+   "prep": [
+    "Donate"
+   ]
+  },
+  "pen": {
+   "bin": "black",
+   "why": "Pens are too small to sort.",
+   "prep": []
+  },
+  "face_mask": {
+   "bin": "black",
+   "why": "Hygiene waste goes to landfill.",
+   "prep": []
+  },
+  "diaper": {
+   "bin": "black",
+   "why": "Hygiene waste goes to landfill.",
+   "prep": []
+  },
+  "cigarette": {
+   "bin": "black",
+   "why": "Cigarette butts go to landfill.",
+   "prep": []
+  },
+  "toothpaste_tube": {
+   "bin": "black",
+   "why": "Tubes are layered plastic.",
+   "prep": []
+  }
+ }
+}
