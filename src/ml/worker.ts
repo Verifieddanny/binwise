@@ -6,6 +6,10 @@ import MODEL from '../../data/model.json';
 
 env.allowLocalModels = false;
 env.useBrowserCache = true;
+// transformers.js points ONNX Runtime at the jsDelivr CDN and, on non-Chrome browsers, re-imports that
+// script from a blob: URL, which Safari/iOS refuses inside a worker ("Importing a module script failed").
+// Clearing it makes ORT use the copy Vite already bundled: same origin, precached, works offline.
+if (env.backends.onnx.wasm) env.backends.onnx.wasm.wasmPaths = undefined as never;
 
 let processor: Awaited<ReturnType<typeof AutoProcessor.from_pretrained>> | null = null;
 let model: Awaited<ReturnType<typeof CLIPVisionModelWithProjection.from_pretrained>> | null = null;
