@@ -4,3 +4,5 @@ dist/
 *.log
 ml/cache/
 public/_samples/
+tsconfig.tsbuildinfo
+.vercel
